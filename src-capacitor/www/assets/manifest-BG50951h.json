@@ -1,0 +1,10 @@
+{
+    "name": "Health Metrics Tracker",
+    "short_name": "HealthMetrics",
+    "description": "Track your health metrics and activity logs",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#ffffff",
+    "theme_color": "#027be3"
+}

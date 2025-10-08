@@ -1,0 +1,116 @@
+:root {
+  /* Typography scale with fluid clamping */
+  --title-1: clamp(3rem, 2.5385rem + 2.0513vw, 4rem);
+  --title-2: clamp(2.4rem, 2.1231rem + 1.2308vw, 3rem);
+  --title-3: clamp(2.1rem, 1.9154rem + 0.8205vw, 2.5rem);
+  --title-4: clamp(1.8rem, 1.7077rem + 0.4103vw, 2rem);
+  --title-5: clamp(1.6rem, 1.5308rem + 0.3077vw, 1.75rem);
+  --title-6: clamp(1.4rem, 1.3538rem + 0.2051vw, 1.5rem);
+  --title-7: clamp(1.2rem, 1.1769rem + 0.1026vw, 1.25rem);
+
+  /* Static sizes */
+  --subheading: 1.2rem;
+  --body: 1rem;
+  --body-bold: 1rem;
+  --body-big: 1.125rem;
+  --body-small: 0.875rem;
+
+  /* Line heights */
+  --line-height-normal: 1;
+  --line-height-subheading: 1.2;
+  --line-height-body-big: 1.125;
+}
+
+/* Utility classes for direct use */
+.title-1 {
+  font-size: var(--title-1);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  margin-block: 10px;
+  font-weight: 500;
+}
+
+.title-2 {
+  font-size: var(--title-2);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  margin-block: 10px;
+  font-weight: 500;
+}
+
+.title-3 {
+  font-size: var(--title-3);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  margin-block: 10px;
+  font-weight: 500;
+}
+
+.title-4 {
+  font-size: var(--title-4);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+}
+
+.title-5 {
+  font-size: var(--title-5);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+}
+
+.title-6 {
+  font-size: var(--title-6);
+  line-height: var(--line-height-normal);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 300;
+}
+
+.title-7 {
+  font-size: var(--title-7);
+  line-height: var(--line-height-normal);
+}
+
+.subheading {
+  font-size: var(--subheading);
+  line-height: var(--line-height-subheading);
+}
+
+.body {
+  font-size: var(--body);
+  line-height: var(--line-height-normal);
+}
+
+.body-bold {
+  font-size: var(--body-bold);
+  line-height: var(--line-height-normal);
+  font-weight: bold;
+}
+
+.body-big {
+  font-size: var(--body-big);
+  line-height: var(--line-height-body-big);
+}
+
+.body-small {
+  font-size: var(--body-small);
+  line-height: var(--line-height-normal);
+}
+
+body {
+  background-color: #d2d0a049;
+}
+
+.metric-card {
+  border-radius: 25px;
+  width: 35%;
+  border: 1px solid #dbdbdb;
+  flex-grow: 1;
+}
+
+@media (max-width: 600px) {
+  .metric-card {
+    width: 100%;
+  }
+}
